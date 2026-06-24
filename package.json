@@ -21,23 +21,23 @@
     "@types/react": "18.2.37",
     "@types/react-dom": "18.2.15",
     "eslint": "8.54.0",
-    "eslint-config-next": "14.0.3",
+    "eslint-config-next": "14.2.35",
     "framer-motion": "^10.16.5",
-    "next": "^14.0.3",
+    "next": "^15.5.18",
     "rc-slider": "^10.4.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-hooks-global-state": "^2.1.0",
     "react-hot-toast": "^2.4.1",
     "react-swipeable": "^7.0.1",
-    "react-use": "^17.4.0",
+    "react-use": "^17.6.1",
     "react-use-keypress": "^1.3.1",
-    "sass": "^1.69.5",
+    "sass": "^1.101.0",
     "typescript": "5.2.2"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.16",
-    "postcss": "^8.4.31",
-    "tailwindcss": "^3.3.5"
+    "postcss": "^8.5.10",
+    "tailwindcss": "^4.3.1"
   }
 }
